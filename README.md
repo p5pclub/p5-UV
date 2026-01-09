@@ -16,7 +16,7 @@ UV is perl interface to [libuv](https://github.com/joyent/libuv).
 
 Not all functions implemented at this time.
 
-Supported functions is:
+Supported functions are:
 
 * `uv_run` (`UV::run`)
 * `uv_now` (`UV::now`)
